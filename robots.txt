@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://carnet-maison-energie.github.io/le-blog-maison-ecologique-3eff/sitemap.xml

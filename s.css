@@ -1,0 +1,15 @@
+body{margin:0;background:#f4f4f0;color:#1f1f1f;font:15px/1.6 "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace}
+#screen{max-width:860px;margin:30px auto;padding:20px 26px;border:1px solid #c9c9c0;background:#ffffff}
+a{color:#005f87;text-decoration:none}
+a:hover{text-decoration:underline}
+.t-dim{color:#7a7a72}
+.t-head{font-size:1.1rem}
+.t-crumbs{margin-top:6px;font-size:.9rem}
+hr{border:0;border-top:1px dashed #c9c9c0;margin:18px 0}
+.t-idx{border-collapse:collapse;width:100%}
+.t-idx td{padding:4px 10px 4px 0;vertical-align:top}
+.t-date{white-space:nowrap;color:#7a7a72;width:120px}
+h1{font-size:1.35rem}
+.t-body img{max-width:100%}
+.t-rel{padding-left:20px}
+.t-foot{font-size:.8rem;color:#7a7a72}
